@@ -120,6 +120,14 @@
 
   "recordings": [
     {
+      "id" : "192",
+      "date": "09/28/2026",
+      "title": "Choosing an Employer: A Mix of Anticipation and Fear of Getting Hurt",
+      "question": "Q1.How can you determine whether a company is legitimate? Q2.What is the right mindset for a job seeker during the probation period? Q3.To change HR's impression that I lack stability, should I stick with a job for a year—even though I dislike it and it doesn't align with my career plan? Q4.I have an opportunity for a part-time evening job; should I give up my current \"stable\" job to look for work during the day while doing the part-time gig at night?",
+      "category": "Development",
+      "audioUrl": "/audio/CCE20260928_求職選擇雇主.mp3"
+    },
+    {
       "id" : "191",
       "date": "09/21/2026",
       "title": "Working with Difficult Coworkers",
