@@ -120,6 +120,14 @@
 
   "recordings": [
     {
+      "id" : "193",
+      "date": "10/05/2026",
+      "title": "How to effectively help those around you who are in need?",
+      "question": "Q1.What principles should helpers embrace, and what pitfalls should they avoid? Q2.How can one help someone struggling with drug addiction?Q3.How can one help someone suffering from a mental illness (such as paranoia)? Q4.How can one help families facing marital difficulties or divorce?",
+      "category": "Colleague",
+      "audioUrl": "/audio/CCE20261005_幫助有需要的人.mp3"
+    },
+    {
       "id" : "192",
       "date": "09/28/2026",
       "title": "Choosing an Employer: A Mix of Anticipation and Fear of Getting Hurt",
