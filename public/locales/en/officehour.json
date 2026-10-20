@@ -120,6 +120,14 @@
 
   "recordings": [
     {
+      "id" : "195",
+      "date": "10/19/2026",
+      "title": "How to Build a Competitive Resume",
+      "question": "Q1.What do employers look for in a resume, and how do they screen candidates? Q2.How can we effectively communicate our skills and value through a resume? Q3.How to leverage AI to prepare a resume?",
+      "category": "Development",
+      "audioUrl": "/audio/CCE20261019_有竞争力的简历.mp3"
+    },
+    {
       "id" : "194",
       "date": "10/12/2026",
       "title": "How do we follow God's will in Trials, challenges, and difficulties at work?",
