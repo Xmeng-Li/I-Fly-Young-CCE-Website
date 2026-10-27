@@ -120,6 +120,14 @@
 
   "recordings": [
     {
+      "id" : "196",
+      "date": "10/26/2026",
+      "title": "My boss’s words and actions are causing me a great deal of distress; what should I do?",
+      "question": "Q1.My boss is very temperamental and often berates us using vulgar language. I try my best to see things from his perspective, yet I frequently find myself thinking about quitting. What should I do? Q2.My boss—who is of the opposite sex—is overly affectionate toward me. I have learned from other female colleagues that he frequently subjects female staff to both verbal and physical harassment. What should I do?",
+      "category": "Boss",
+      "audioUrl": "/audio/CCE20261026_老闆言行的困擾.mp3"
+    },
+    {
       "id" : "195",
       "date": "10/19/2026",
       "title": "How to Build a Competitive Resume",

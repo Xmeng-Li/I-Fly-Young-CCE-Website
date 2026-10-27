@@ -35,7 +35,7 @@ const Home = () => {
   // Sort by date descending (most recent first)
   const sortedRecordings = [...recordings].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
   // Get the most recent recordings
-  const mostRecentRecordings = sortedRecordings.slice(0, 3); 
+  const mostRecentRecordings = sortedRecordings.slice(0, 2); 
 
   const [expanded, setExpanded] = useState(false);
   const visibleCount = expanded ? 9 : 6;
@@ -98,6 +98,11 @@ const Home = () => {
               {t("viewMore", { ns: "officehour" })}
             </Link>
           </div> */}
+          
+          {/* Winter time change */}
+          <div className="home-recording-item">
+            <div className="home-recording-title">{t("homeTimeChange")}</div>
+          </div>
           {mostRecentRecordings.map((rec) => (
             <div key={rec.id} className="home-recording-item">
               <div className="home-recording-title">{rec.title}</div>
