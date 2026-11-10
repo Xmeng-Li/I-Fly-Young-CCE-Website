@@ -120,6 +120,14 @@
 
   "recordings": [
     {
+      "id" : "197",
+      "date": "11/09/2026",
+      "title": "Breaking Through Bottlenecks in Work or Ministry",
+      "question": "Q1.How do bottlenecks in work or ministry arise? Q2.How can one break through these bottlenecks?",
+      "category": "Faith",
+      "audioUrl": "/audio/CCE20261109_突破工作或服事上的瓶頸.mp3"
+    },
+    {
       "id" : "196",
       "date": "10/26/2026",
       "title": "My boss’s words and actions are causing me a great deal of distress; what should I do?",

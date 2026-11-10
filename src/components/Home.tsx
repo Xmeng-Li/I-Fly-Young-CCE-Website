@@ -99,7 +99,7 @@ const Home = () => {
             </Link>
           </div> */}
           
-          {/* Winter time change */}
+          {/* Winter time change or no OH*/}
           <div className="home-recording-item">
             <div className="home-recording-title">{t("homeTimeChange")}</div>
           </div>
