@@ -120,6 +120,14 @@
 
   "recordings": [
     {
+      "id" : "198",
+      "date": "11/16/2026",
+      "title": "Workplace Ministry",
+      "question": "Q1.How can I introduce heavenly principles—in a simple and accessible way—into the workplaces of those I am ministering to (such as non-believing children, colleagues, etc.)? Q2.I aspire to be a manager who honors God and benefits others; how should I handle a subordinate who is frequently careless in their work, yet still finds time to hold a side job elsewhere? Q3.I have a heart for mission within the workplace—not through verbal preaching, but by living out my faith. As I become more deeply involved with CCE, how should I balance this with my fellowship and commitment to my local church?",
+      "category": "Faith",
+      "audioUrl": "/audio/CCE20261116_職場服事.mp3"
+    },
+    {
       "id" : "197",
       "date": "11/09/2026",
       "title": "Breaking Through Bottlenecks in Work or Ministry",
