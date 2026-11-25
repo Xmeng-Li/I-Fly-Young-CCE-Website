@@ -5,11 +5,11 @@
   
   "viewAll": "View All",
   "ohRecent": "Most Recent",
-  "ohColleague": "Colleagues",
+  "ohBossCoworker": "Boss & Coworkers",
   "ohFaith": "Faith & Work",
-  "ohBoss": "Supervisor",
   "ohDev": "Self Development",
   "ohFocus": "Focus Group",
+  "ohFamily": "Family",
   
   "MeetingTitle": "Meeting Time & Format",
   "leftTitle": "Meeting Time",
@@ -106,11 +106,11 @@
   "topic": "Topic",
   "categories": {
     "allTopic": "All Topics",
-    "boss": "Supervisor",
-    "colleague": "Colleagues",
+    "bossCoworker": "Boss & Coworkers",
     "faith": "Faith & Work",
     "development": "Self Development",
-    "focusGroup": "Focus Group"
+    "focusGroup": "Focus Group",
+    "family": "Family"
   },
   "viewMore": "View More",
   "search": "Search",
@@ -119,6 +119,14 @@
 
 
   "recordings": [
+    {
+      "id" : "199",
+      "date": "11/23/2026",
+      "title": "Family Series: Nurturing Your Child With the Right Heart",
+      "question": "Q1.How to Teach Children to Do What Is Right? Reference #1: I admire your courage to take responsibility.",
+      "category": "Family",
+      "audioUrl": "/audio/CCE20261123_家庭篇-用心愛孩子.mp3"
+    },
     {
       "id" : "198",
       "date": "11/16/2026",
@@ -140,7 +148,7 @@
       "date": "10/26/2026",
       "title": "My boss’s words and actions are causing me a great deal of distress; what should I do?",
       "question": "Q1.My boss is very temperamental and often berates us using vulgar language. I try my best to see things from his perspective, yet I frequently find myself thinking about quitting. What should I do? Q2.My boss—who is of the opposite sex—is overly affectionate toward me. I have learned from other female colleagues that he frequently subjects female staff to both verbal and physical harassment. What should I do?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20261026_老闆言行的困擾.mp3"
     },
     {
@@ -164,7 +172,7 @@
       "date": "10/05/2026",
       "title": "How to effectively help those around you who are in need?",
       "question": "Q1.What principles should helpers embrace, and what pitfalls should they avoid? Q2.How can one help someone struggling with drug addiction?Q3.How can one help someone suffering from a mental illness (such as paranoia)? Q4.How can one help families facing marital difficulties or divorce?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20261005_幫助有需要的人.mp3"
     },
     {
@@ -180,7 +188,7 @@
       "date": "09/21/2026",
       "title": "Working with Difficult Coworkers",
       "question": "Q1.What types of difficult coworkers have you encountered? Q2.How can we respond in a way that blesses them?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260921_難相處的同事.mp3"
     },
     {
@@ -188,7 +196,7 @@
       "date": "09/14/2026",
       "title": "Enjoying Work: Establishing and Maintaining Healthy Workplace Boundaries",
       "question": "Q1.What healthy boundaries need to be established in the workplace? Q2.How can these boundaries be established and maintained?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260914_職場上的健康界限.mp3"
     },
     {
@@ -212,7 +220,7 @@
       "date": "08/24/2026",
       "title": "My job is making me miserable; what should I do?",
       "question": "Q1.My boss doesn't appreciate my hard work and directs negative emotions toward me, making me want to quit. What should I do? Q2.My colleague frequently subjects me to verbal abuse and makes things difficult for me at every turn. I want to fight back, but I can't out-argue him. This situation is causing me great distress — what should I do?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260824_想辭職MP3.mp3"
     },
     {
@@ -236,7 +244,7 @@
       "date": "08/03/2026",
       "title": "(Living Out Love) Managing Underperforming Subordinates",
       "question": "Q1.What should I do about a new employee who frequently makes careless mistakes? Should I list all the errors and report them to higher management, or simply issue a direct directive (such as limiting mistakes to a maximum of five per week)? Q2.A long-serving employee frequently works overtime due to a slow work pace; I have tried various methods to help him, but with little success. What should I do? Q3.My daily work schedule is very tight, leaving me with insufficient time to mentor and develop the few subordinates on my team who are underperforming. My supervisor is aware of this situation, and no major issues have arisen so far; do I still need to take any further action?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260803_管理績效不好的下屬.mp3"
     },
     {
@@ -268,7 +276,7 @@
       "date": "07/06/2026",
       "title": "I have observed improper management practices within the company that are causing waste and affecting morale; what should I do?",
       "question": "Q1.Management in other departments has failed to take effective measures, resulting in a waste of company resources; what should I do? Q2.Management in other departments has handled promotions in a way that failed to win over the team, leading to dissatisfaction; I am worried that a similar unfair situation might happen to me. What should I do?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260706_不當的管理MP3.mp3"
     },
     {
@@ -300,7 +308,7 @@
       "date": "06/08/2026",
       "title": "What should I do when authorities disagree?",
       "question": "Q1.When authorities disagree, how do I weigh their input and decide which direction to take?Q2.When I can’t meet everyone’s expectations, how can I say no without harming relationships?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260608_权威意见不一致.mp3"
     },
     {
@@ -308,7 +316,7 @@
       "date": "06/01/2026",
       "title": "What should I do when I see unfairness at work? ",
       "question": "Q1.How can I tell I am seeing the full picture? Q2. What is the difference between supporting a colleague and becoming involved in their conflict?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260601_职场上的不公平.mp3"
     },
     {
@@ -348,7 +356,7 @@
       "date": "04/27/2026",
       "title": "My boss is actively pursuing a side hustle, and it's really bothering me. What should I do?",
       "question": "Q1. My supervisor has invited and encouraged team members to participate in her side business, and frequently circulates messages related to this venture during working hours—a clear violation of company policy (which explicitly prohibits conducting side business operations or related activities during work hours). How should I respond to this situation? Q2. It seems that the colleagues who collaborate closely with her on side projects tend to receive more attention or resources in their primary roles. I am concerned that if I do not participate—or choose to keep my distance—it could negatively impact my opportunities for advancement in my main job. What should I do?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260427_上司發展副業.mp3"
     },
     {
@@ -356,7 +364,7 @@
       "date": "04/20/2026",
       "title": "Key Challenges in Cross-Functional Collaboration",
       "question": "Q1. What are the common challenges and opportunities in cross-team or cross-functional collaboration? Q2. How can we drive high performance while fostering good working relationships?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260420跨团队合作.mp3"
     },
     {
@@ -404,7 +412,7 @@
       "date": "03/09/2026",
       "title": "I’ve experienced some unfair treatment at work that makes me uncomfortable. I’d like to find a constructive way to win people over, but I have concerns about how to proceed. What would you recommend?",
       "question": "Q1. What is fairness? Is fairness even possible? Besides fairness, what other factors can we consider? Q2. How can I try to win people over? What are my concerns? What should I consider?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260309_遇到不公平的對待.mp3"
     },
     {
@@ -412,7 +420,7 @@
       "date": "03/02/2026",
       "title": "Leading a Team in the Workplace",
       "question": "Q1.What are the most important core competencies when leading a team? Q2. What are the key challenges of effective team leadership?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260302_職場帶領團隊.mp3"
     },
     {
@@ -476,7 +484,7 @@
       "date": "12/22/2025",
       "title": "1. About CCE Sponsored Apprenticeship. 2. As a hiring manager, how can you use online interviews to find suitable remote employees for international teams?",
       "question": "Q1. CCE Sponsored Apprenticeship? Why? Q2.What services does CCE Sponsored Apprenticeship provide? who does it serve? Q3. How is CCE Sponsored Apprenticeship different from CCE Digital Service? Q4. What questions should I ask and what should I observe during an online interview?Q5. What are the special considerations for employees working remotely across international borders?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20251222_1贊助學徒2面談跨國員工MP3.m4a"
     },
     {
@@ -492,7 +500,7 @@
       "date": "12/08/2025",
       "title": "Become a competent and happy manager",
       "question": "Q1. As (middle) management, how to manage relaying directives from upper level and the resistance/ emotional response from front line staff? Q2.How to advocate for your team, ex. put credit to where it belongs, avoid other team leaders dumping responsibility to my team? Q3. Setting proper expectations for employees",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20251208_快樂的主管MP3.mp3"
     },
     {
@@ -532,7 +540,7 @@
       "date": "10/27/2025",
       "title": "Communicate effectively with your boss",
       "question": "Q1. Because my work structure is relatively flexible (with flexible working hours), communication with my boss primarily relies on text messages. This is a very passive approach, requiring me to wait for a response before moving forward. I don't have regular one-on-one conversations or meetings. Do you have any suggestions for improving communication patterns and efficiency?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20251027_有效的與老闆溝通MP3.mp3"
     },
     {
@@ -540,7 +548,7 @@
       "date": "10/20/2025",
       "title": "Dealing with colleagues of different values or beliefs",
       "question": "Q1. How to befriend non-believers at work? I feel that I don’t have much common language with them. Q2. How to deal with colleagues who have different values？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20251020_與未信主同事打交道MP3.mp3"
     },
     {
@@ -572,7 +580,7 @@
       "date": "09/22/2025",
       "title": "How to work with such kind of leader?",
       "question": "Q1. What I can't stand most is weakness or incompetence in leaders? Q2. My leader has weak external coordination skills and often pushes our team to do other teams' work, causing our own projects to be repeatedly delayed and even requiring overtime to catch up. How should I work with such a leader?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250922_與領導共事MP3.mp3"
     },
     {
@@ -596,7 +604,7 @@
       "date": "08/25/2025",
       "title": "I behave like two completely different people at work and off work",
       "question": "Q1. At work, I'm as alert and assertive as a fighter jet entering a battlefield, defending myself from my colleagues. But in real life, I'm relaxed and vulnerable. It's like two completely different people. Why? How can I achieve a balance? Q2. Are my work and life attitudes and habits the same? Do I bring my attitudes and habits from life into work, or do I bring my attitudes and habits from work into life?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250825_工作與生活判若兩人MP3.mp3"
     },
     {
@@ -620,7 +628,7 @@
       "date": "08/04/2025",
       "title": "How to motivate team without control over rewards?",
       "question": "Q1. What are the intrisic motivators at workplace? Q2. How can we help employees develop a sense of ownership?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250804_调动员工积极性.mp3"
     },
     {
@@ -644,7 +652,7 @@
       "date": "07/14/2025",
       "title": "How to deal with conflicts of interest with colleagues",
       "question": "Q1. What if I don't fight for benefits in the workplace and my colleagues take away my resources? Q2. Because I enter the workplace and there is a competitive relationship, I will be very defensive and alert to my colleagues around me, and I will maintain a good state on the surface. But I will be very competitive for benefits. If I don't fight for benefits, how can I deal with the problem of colleagues taking away my resources or bullying me?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250714_處理與同事的利益衝突MP3.mp3"
     },
     {
@@ -684,7 +692,7 @@
       "date": "06/09/2025",
       "title": "On boundaries in the workplace",
       "question": "Q1.What are the boundaries in the workplace? How do these boundaries come about? Q2.Shall I say No? When to say No? How to Say No?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250609_職場上的界限MP3.mp3"
     },
     {
@@ -732,7 +740,7 @@
       "date": "04/21/2025",
       "title": "I don't want to gossip, but I also don't want to offend anyone. What should I do?",
       "question": "Q1.My factory manager's wife always talks to me about other people. I am a child of God and cannot talk about other people's bad things with her. But I don't respond to her and she stops talking to me. What should I do?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250421_不想説閒話MP3.mp3"
     },
     {
@@ -804,7 +812,7 @@
       "date": "02/17/2025",
       "title": "What should I do if I see injustice at workplace?",
       "question": "Q1. My boss has lowered my salary for a long time and I feel aggrieved. What should I do? Q2. I have seen and experienced political struggle and persecution from superiors, rank-and-file, and subordinates in the company. In addition to praying, should I face it directly, point it out, and persist? What should I do?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250217_工作上的不公義.mp3"
     },
     {
@@ -844,7 +852,7 @@
       "date": "01/13/2025",
       "title": "Two bosses have different opinions, what should I do?",
       "question": "Q1.I have two bosses (authorities) and their opinions conflict. Who should I listen to? Q2. Whose needs should I meet? What can I do?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250113_兩個老闆MP3.mp3"
     },
     {
@@ -860,7 +868,7 @@
       "date": "12/16/2024",
       "title": "How to face the boss...",
       "question": "Q1. Should I talk to my boss about a salary increase? how to talk about it? Q2. How to face the impossible task assigned by the boss?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241216_面對老闆MP3.mp3"
     },
     {
@@ -868,7 +876,7 @@
       "date": "12/09/2024",
       "title": "Seeking first to understand then be understood",
       "question": "How to deal with the discrepancies between boss's evaluation and self evaluation? How to respond manager's feedback?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241209_尋求被理解MP3.mp3"
     },
     {
@@ -884,7 +892,7 @@
       "date": "11/25/2024",
       "title": "How to respond to the boss's emotions",
       "question": "The leader at work is emotionally unstable and often handles problems by swearing and getting angry (without directly telling her what she thinks). Although sometimes I know what she thinks, in this state, I don't want to I can satisfy her requests in this way at any time, because it consumes a lot of my strength to deal with her emotions every time. What should I do? Can I pursue other job opportunities?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241125_回應領導的情緒MP3.mp3"
     },
     {
@@ -892,7 +900,7 @@
       "date": "11/18/2024",
       "title": "How to lead a team",
       "question": "Q1: I have no management responsibilities, should I be concerned about this issue? Q2: As a (junior, middle, senior) manager of a company/unit, how should I lead my team? Q3: As the person in charge of the company, how should I lead the team?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241118_如何帶領團隊MP3.mp3"
     },
     {
@@ -916,7 +924,7 @@
       "date": "10/28/2024",
       "title": "How to handle conflicts with colleagues",
       "question": "Q1: My colleague is very articulate, likes to steal the limelight, and even likes to take credit for everything I do. My boss can’t do anything to him and asks me to be patient. What should I do? Q2: I will compromise in the moment because I am afraid that my colleagues will be angry, but I will feel useless afterwards. What should I do? Q3: I will make a habit of choosing a plan that is more acceptable to my colleagues to avoid conflicts. Is this right? What should I do?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241028_如何處理和同事間的衝突.mp3"
     },
     {
@@ -932,7 +940,7 @@
       "date": "10/14/2024",
       "title": "As the head of a department, what should I do?",
       "question": "Q1: I am the head of the company's human resources department. One of the company's indicators was not achieved and was attributed to the human resources department. I analyzed the reasons and proposed a solution. To solve the problem, we must reform. The company asked me to produce a data analysis report. I made a complete analysis report, but it was never approved and the problem was never solved. Since I can't solve these problems, the company's senior management has been putting pressure on me. What should I do?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241014_部門的負責人該怎麽辦.mp3"
     },
     {
@@ -940,7 +948,7 @@
       "date": "10/07/2024",
       "title": "How to build a relationship with my boss?",
       "question": "Q1: I have recently been transferred from an engineer to a project leader, and I am still learning the new role. The new boss has a marketing background, and I cannot feel comfortable communicating with her. How can I build a relationship with my boss?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241007_建立與老闆的關係.mp3"
     },
     {
@@ -948,7 +956,7 @@
       "date": "09/30/2024",
       "title": "What should I do if I am wronged at work?",
       "question": "Q1: My colleague's one-sided statement made my boss think it was my fault, what should I do?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240930_職場上被冤枉MP3.mp3"
     },
     {
@@ -956,7 +964,7 @@
       "date": "09/23/2024",
       "title": "Interaction with colleagues at work",
       "question": "Q1: How to help my colleague who holds a negative view on others' intent?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240923_職場中與人的互動MP3.mp3"
     },
     {
@@ -980,7 +988,7 @@
       "date": "09/02/2024",
       "title": "Submit to a boss who is not easy to obey",
       "question": "The Bible teaches that you must obey your boss, both gentle and perverse.\nQ1: What are the reasons that prevent you from obeying your boss? Q2: How to overcome these obstacles? Q3: If my boss often asks me to do things that are within the scope of his responsibilities, I feel a little unfair and I also feel that my boss has not shouldered the responsibilities he should bear. How to respond? Do you want to obey blindly?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240902_順服老闆MP3.mp3"
     },
     {
@@ -988,7 +996,7 @@
       "date": "08/26/2024",
       "title": "Managing disobedient subordinates",
       "question": "Q1: How to manage subordinates who are disobedient and do not follow instructions? Q2: I have reported to my supervisor that I would like to remove the disobedient subordinate from his current position. Is this correct? ",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240826_不順服的下屬MP3.mp3"
     },
     {
@@ -1060,7 +1068,7 @@
       "date": "06/24/2024",
       "title": "How to deal with a critical boss? How to become a manager who develops subordinates?",
       "question": "1.(As an employee) How do you deal with a boss who tends to criticize and judge others? My boss is quite sensitive. Sometimes he will jump to conclusions based on a certain fragment of an event and he is very confident in his judgment. Sometimes I feel wronged or feel judged. How should I deal with it when faced with judgment? 2. (As an employee) In the sharing session on 5/27, I mentioned the trust relationship with the boss. Whether the boss can make others trust him and be willing to communicate requires certain qualities, but my boss is completely opposite to these qualities. The boss feels insecure and distrustful. Sometimes I really don’t want to talk to him much, and he won’t change in a short period of time. How do I respond when I feel disrespected, not listened to, criticized, and the boss is the only one speaking? 3. (As a supervisor) At the 5/27 gathering, it was mentioned that as a supervisor, one often faces a problem, which is dissatisfaction with the work of subordinates. When you are dissatisfied with the work of your subordinates, what are some ways to deal with it that are more likely to help them?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240624_面對批評論斷的老板MP3.mp3"
     },
     {
@@ -1084,7 +1092,7 @@
       "date": "06/03/2024",
       "title": "Colleagues who sow discord",
       "question": "Q1: What should you do if you encounter a colleague who likes to gossip ? It has caused discord between the team?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240603_搬弄是非的同事MP3.mp3"
     },
     {
@@ -1092,7 +1100,7 @@
       "date": "05/27/2024",
       "title": "My employees don't initiate conversations with me, why?",
       "question": "Q1: What kind of people do I like to talk to? Q2: What kind of boss do I like to talk to? Q3: My employees don't initiate conversations with me, why?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240527_員工不主動和我説話MP3.mp3"
     },
     {
@@ -1100,7 +1108,7 @@
       "date": "05/20/2024",
       "title": "What if my boss at work is also my authority at church...",
       "question": "Q1: What are the (expected) benefits? Q2: What are the (expected) challenges? Q3: How should I respond if my boss at work invites me to attend his church?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240520_老闆和教會權柄MP3.mp3"
     },
     {
@@ -1164,7 +1172,7 @@
       "date": "03/25/2024",
       "title": "Work overtime and Obedience",
       "question": "Q1: My boss keeps asking me to work overtime (which is not part of my job). Do I need to obey him all the time? Q2: How to communicate wisely with my boss?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240325加班與順服.mp3"
     },
     {
@@ -1172,7 +1180,7 @@
       "date": "03/18/2024",
       "title": "How to deal with small groups in the company?",
       "question": "Q1: Why are there small groups in the company? Q2: Shall I participate at these small group(s)?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240318公司内的小團體.mp3"
     },
     {
@@ -1180,7 +1188,7 @@
       "date": "03/11/2024",
       "title": "Management: Leading loners or subject matter expert(s)",
       "question": "Q1: How to lead a team (or person) who has no less, or even more subject matter expertise than me? Q2: How to lead/help a loner, or a person who has strong opinions?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240311_管理MP3.mp3"
     },
     {
@@ -1188,7 +1196,7 @@
       "date": "03/04/2024",
       "title": "Dealing with colleague(s) having animosity against me",
       "question": "Q1: I can feel one colleague's clear animosity against me, and I constantly run into challenges communicating with him. What are the possible reasons? Q2: How should I adjust myself, or what actions could I take, so I can get the task going?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240304_懷有敵意的同事MP3.mp3"
     },
     {
@@ -1196,7 +1204,7 @@
       "date": "02/26/2024",
       "title": "An assignment that is beyond my expertise",
       "question": "Q1. My boss give me an assignment that is not beyond my expertise. It really stressed me out. What is my boss thinking? Q2. Shall I accept such assignment? What should I consider? How should I respond?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240226_上司交辦我不熟悉領域的項目.mp3"
     },
     {
@@ -1204,7 +1212,7 @@
       "date": "02/19/2024",
       "title": "Working with (overconfident, talkative) people",
       "question": "Q1: How to work with or react to someone that is overly confident? Q2: How to conduct effective communication with talkative people (who tends to share excessive amount of information or dominate the conversation)?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240219_與過度自信喜歡長篇大論的人共事.mp3"
     },
     {
@@ -1212,7 +1220,7 @@
       "date": "02/05/2024",
       "title": "Should I care about everything that my boss cares about?",
       "question": "Q1. Should I be close to the coworker who has tension with my boss? Q2. Should I care about everything that my boss cares abour? Or what should I care about?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240205_關心老闆在乎的哪些事.mp3"
     },
     {
@@ -1220,7 +1228,7 @@
       "date": "01/29/2024",
       "title": "How to be with my boss",
       "question": "Q1: Can I treat my boss as my friend? Q2: What's the boundary when dealing with my boss?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240129_與老闆相處.mp3"
     },
     {
@@ -1236,7 +1244,7 @@
       "date": "01/15/2024",
       "title": "Managing employee's expectations on task assignments",
       "question": "Q1: One of my team members are selective about his task assignment. He likes certain task assignments that are beneficial to his performance or growth, and shows discontents for other assignments (that might not look that shiny). What can I do?   Q2: Among all task assignments from my manager, I like those assignments that can help my performance or growth. Can I share my preferences? If so, how?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240115_對工作内容的期待MP3.mp3"
     },
     {
@@ -1244,7 +1252,7 @@
       "date": "01/08/2024",
       "title": "How to manage expectations from colleagues",
       "question": "Q1: My colleague(s) would share his(her) negative opinions about our boss and other colleagues. What can I do? Q2: My colleague, who referred me to my current employer and also a sister in Christ, expects me to give her heads up for all company business I am involved. She is not my supervisor. What can I do?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240108_職場服事MP3.mp3"
     },
     {
@@ -1324,7 +1332,7 @@
       "date": "10/16/2023",
       "title": "Relationships and conflicts in the workplace",
       "question": "Q1: What should I do when facing challenges in interpersonal relationships at work? Q2: My values at work are different from those of my colleagues and leaders, and I cannot fit into any team. What should I do?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20231016_人際關係與價值觀MP3.mp3"
     },
     {
@@ -1356,7 +1364,7 @@
       "date": "09/18/2023",
       "title": "My boss doesn’t help; A good manager",
       "question": "Q1: What should I do if I have a problem and my supervisor is unwilling to help me solve it? Q2: What qualities does a good manager need to have, and how can I cultivate these qualities at work?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230918_管理者的素質MP3.mp3"
     },
     {
@@ -1364,7 +1372,7 @@
       "date": "09/11/2023",
       "title": "Communicating with people of strong personality",
       "question": "Q1. What are the characteristics of a strong person? Q2. How should I communicate with a strong colleague or boss?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230911_與強勢的人溝通MP3.mp3"
     },
     {
@@ -1396,7 +1404,7 @@
       "date": "08/07/2023",
       "title": "Unfair bosses and proper communication",
       "question": "Q1: Character: Obedience: If you feel that your boss is unfair, how should you obey him? Q2: Communication: If your work results and performance do not satisfy your superiors, how should you face and respond?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230807_品格_溝通MP3.mp3"
     },
     {
@@ -1412,7 +1420,7 @@
       "date": "07/24/2023",
       "title": "Colleagues, Boss, and Boundary",
       "question": "Q1: Should I help my coworkers on personal matters that are not work related? What are the boundaries? Q2: Should I help my boss on personal matters that are not work related? What are the boundaries? Q3: I have been helping my boss on personal matters (not work related) for a while, but I don’t want to do it anymore. What should I do?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230724私人事務_同事_老闆和界限MP3.mp3"
     },
     {
@@ -1444,7 +1452,7 @@
       "date": "06/12/2023",
       "title": "Asking questions",
       "question": "Q1. Does your boss ask difficult questions? What are those questions? How can you best answer them? Q2. What are the important questions to ask (my boss/coworkers/myself?) at work?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230612_提問mp3.mp3"
     },
     {
@@ -1492,7 +1500,7 @@
       "date": "04/17/2023",
       "title": "How to bless a difficult boss",
       "question": "Q1. How to bless an unlovable boss? Last time I shared that bitterness is a factor that hinders blessing bosses, and the torrent of time is in God's hands. If a Christian boss reveals his own pride, has big mood swings, is often angry, has a strong personality, is prone to criticizing and judging others, and often feels disrespected, judged, and misunderstood in the process of getting along with him, how can I not be bitter and bless my boss better? Can you share more details on how to overcome your bitterness and these negative feelings and continue to love an unlovable person? Q2. How to be a (easily) lovable boss? Q3. Should the debts owed from normal operations be recovered? How to recover them in accordance with God's will? The desire to collect debts is very urgent. Doesn't it glorify God?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230417_祝福不容易愛的老板_應收賬款.mp3"
     },
     {
@@ -1500,7 +1508,7 @@
       "date": "04/10/2023",
       "title": "Blessing your boss VS. Following your boss",
       "question": "Q1. Please explain the 'want to be ahead of the boss, but work behind the boss' mentioned on 3/27. Can you give an actual example? Q2. Same as above, if you find a problem in a certain business, can you raise it to the boss? Or make directional suggestions? Q3. In the workplace, how to set the sales price and profit ratio is in God's will? Q4. Is there any difference between 'blessing the boss' and 'obeying the boss' in the workplace? Does this view apply to the authority of the church?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230410_銷售價格_祝福老闆和順服老闆的不同.mp3"
     },
     {
@@ -1508,7 +1516,7 @@
       "date": "04/03/2023",
       "title": "My boss doesn't value or listen to me, what should I do?",
       "question": "My boss doesn't value my opinions. 1. He never asks for my opinions before making decisions. What should I do? 2. He asks for my opinions but still insists on his own way of doing things. What should I do?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230403_我的老闆不重視我的意見.mp3"
     },
     {
@@ -1516,7 +1524,7 @@
       "date": "03/27/2023",
       "title": "What do I want, what do I need, and how do I get what I need from my boss?",
       "question": "",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230327_從我的老闆得到什麽.mp3"
     },
     {
@@ -1532,7 +1540,7 @@
       "date": "03/13/2023",
       "title": "Interacting with Christians at work",
       "question": "Q1. All my colleagues are Christians. They come from different churches and some from the same church. How do I deal with the sinfulness of other Christian colleagues at work and the conflicts and tensions between them? (For example, pride, competition, laziness, small groups, flattering the powerful and bullying the weak, inconsistency between what I say and what I do, inconsistent interpretation of the truth, etc.)",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230313_同事是基督徒_r1.mp3"
     },
     {
@@ -1588,7 +1596,7 @@
       "date": "12/05/2022",
       "title": "My boss is not satisfied with my work",
       "question": "",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20221205_老闆對我的工作不滿意.mp3"
     },
     {
@@ -1612,7 +1620,7 @@
       "date": "10/17/2022",
       "title": "(Re) building trust between you and your boss?",
       "question": "Q1. How to build trust with your boss? Q2. How to rebuild trust with your boss?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20221017_建立和老闆之間的信任.mp3"
     },
     {

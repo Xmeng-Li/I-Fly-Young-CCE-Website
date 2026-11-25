@@ -155,11 +155,11 @@ class OfficeHours extends Component<OfficeHoursProps> {
     const viewAll: string = t("viewAll", { ns: "officehour" });
     const viewMoreText: string = t("viewMore", { ns: "officehour" });
     const mostRecent = recordings.slice(0, 3);
-    const workAndColleagues = recordings.filter((r) => r.category === "Colleague").slice(0, 3);
+    const bossAndCoworkers = recordings.filter((r) => r.category === "BossAndCoworkers").slice(0, 3);
     const faithAndWork = recordings.filter((r) => r.category === "Faith").slice(0, 3);
-    const workAndBoss = recordings.filter((r) => r.category === "Boss").slice(0, 3);
     const selfDev = recordings.filter((r) => r.category === "Development").slice(0, 3);
     const focusGrp = recordings.filter((r) => r.category === "Focus").slice(0, 3);
+    const family = recordings.filter((r) => r.category === "Family").slice(0, 3);
 
     // Bottom Section 
     const panelists: Panelist[] = t("speaker", { ns: "officehour", returnObjects: true });
@@ -194,12 +194,6 @@ class OfficeHours extends Component<OfficeHoursProps> {
         <path fill-rule="evenodd" clip-rule="evenodd" d="M6.03748 2.49998C6.03748 1.86346 6.2877 1.25301 6.7331 0.802919C7.1785 0.352832 7.78259 0.0999756 8.41248 0.0999756H10.7875C11.4174 0.0999756 12.0215 0.352832 12.4669 0.802919C12.9123 1.25301 13.1625 1.86346 13.1625 2.49998V6.09998H16.725C17.3549 6.09998 17.959 6.35283 18.4044 6.80292C18.8498 7.25301 19.1 7.86346 19.1 8.49998V10.9C19.1 11.5365 18.8498 12.1469 18.4044 12.597C17.959 13.0471 17.3549 13.3 16.725 13.3H13.1625V21.7C13.1625 22.3365 12.9123 22.9469 12.4669 23.397C12.0215 23.8471 11.4174 24.1 10.7875 24.1H8.41248C7.78259 24.1 7.1785 23.8471 6.7331 23.397C6.2877 22.9469 6.03748 22.3365 6.03748 21.7V13.3H2.47498C1.84509 13.3 1.241 13.0471 0.795597 12.597C0.350198 12.1469 0.0999756 11.5365 0.0999756 10.9V8.49998C0.0999756 7.86346 0.350198 7.25301 0.795597 6.80292C1.241 6.35283 1.84509 6.09998 2.47498 6.09998H6.03748V2.49998ZM10.7875 2.49998H8.41248V7.29998C8.41248 7.61824 8.28736 7.92346 8.06466 8.1485C7.84197 8.37355 7.53992 8.49998 7.22498 8.49998H2.47498V10.9H7.22498C7.53992 10.9 7.84197 11.0264 8.06466 11.2514C8.28736 11.4765 8.41248 11.7817 8.41248 12.1V21.7H10.7875V12.1C10.7875 11.7817 10.9126 11.4765 11.1353 11.2514C11.358 11.0264 11.66 10.9 11.975 10.9H16.725V8.49998H11.975C11.66 8.49998 11.358 8.37355 11.1353 8.1485C10.9126 7.92346 10.7875 7.61824 10.7875 7.29998V2.49998Z" fill="#0E426C" stroke="#0E426C" stroke-width="0.2"/>
         </svg>
     );
-    const Boss = () => (
-      <svg width="21" height="23" viewBox="0 0 22 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M5.5 5.6C5.5 4.49243 5.82257 3.40972 6.42692 2.48881C7.03126 1.56789 7.89025 0.850128 8.89524 0.426277C9.90024 0.00242638 11.0061 -0.108472 12.073 0.107605C13.1399 0.323682 14.1199 0.857031 14.8891 1.6402C15.6583 2.42338 16.1821 3.4212 16.3943 4.5075C16.6065 5.59379 16.4976 6.71976 16.0813 7.74303C15.6651 8.76629 14.9601 9.6409 14.0556 10.2562C13.1512 10.8716 12.0878 11.2 11 11.2C9.54131 11.2 8.14236 10.61 7.11091 9.5598C6.07946 8.50959 5.5 7.08521 5.5 5.6ZM8.64286 5.6C8.64286 6.07468 8.7811 6.53869 9.04011 6.93337C9.29911 7.32805 9.66725 7.63566 10.098 7.81731C10.5287 7.99896 11.0026 8.04649 11.4599 7.95389C11.9171 7.86128 12.3371 7.6327 12.6668 7.29706C12.9964 6.96141 13.2209 6.53377 13.3119 6.06822C13.4028 5.60266 13.3561 5.1201 13.1777 4.68156C12.9993 4.24302 12.6972 3.86819 12.3096 3.60447C11.9219 3.34076 11.4662 3.2 11 3.2C10.3748 3.2 9.7753 3.45286 9.33325 3.90295C8.8912 4.35303 8.64286 4.96348 8.64286 5.6ZM22 20.8V24H0V20.8C0 20.8 0 14.4 11 14.4C22 14.4 22 20.8 22 20.8ZM18.8571 20.8C18.6371 19.552 16.7671 17.6 11 17.6C5.23286 17.6 3.25286 19.696 3.14286 20.8" fill="#0E426C"/>
-        </svg>
-
-    );
     const Plant = () => (
       <svg width="19" height="28" viewBox="0 0 18 27" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M8.83777 17.7637V7.94548M8.83777 7.94548C8.83777 4.67275 8.83777 1.40002 16.2753 1.40002C16.2753 4.67275 16.2753 7.94548 8.83777 7.94548ZM0.337769 17.7637H17.3378M15.2128 17.7637L13.0878 25.4H4.58777L2.46277 17.7637M8.83777 12.3091C8.83777 9.03639 8.83777 5.76366 1.40027 5.76366C1.40027 9.03639 1.40027 12.3091 8.83777 12.3091Z" stroke="#0E426C" stroke-width="2.8"/>
@@ -210,6 +204,13 @@ class OfficeHours extends Component<OfficeHoursProps> {
         <path d="M24.3544 17.1346C24.6359 16.8559 24.9705 16.7166 25.3581 16.7166C25.7457 16.7166 26.0798 16.8559 26.3604 17.1346L28.5777 19.3634C28.8592 19.6421 29 19.9671 29 20.3386C29 20.7101 28.8592 21.0351 28.5777 21.3137C28.2961 21.5923 27.9676 21.7316 27.5922 21.7316C27.2168 21.7316 26.8884 21.5923 26.6068 21.3137L24.3544 19.1197C24.0728 18.841 23.932 18.5104 23.932 18.1278C23.932 17.7452 24.0728 17.4141 24.3544 17.1346ZM25.7621 0.417916C26.0437 0.696527 26.1845 1.02761 26.1845 1.41116C26.1845 1.79472 26.0437 2.12533 25.7621 2.40302L23.5449 4.59708C23.2634 4.87569 22.9292 5.01499 22.5426 5.01499C22.1559 5.01499 21.8213 4.87569 21.5388 4.59708C21.2563 4.31846 21.1156 3.98785 21.1165 3.60522C21.1174 3.2226 21.2582 2.89151 21.5388 2.61197L23.7913 0.417916C24.0728 0.139305 24.4013 0 24.7767 0C25.1521 0 25.4806 0.139305 25.7621 0.417916ZM3.23787 0.417916C3.51942 0.139305 3.854 0 4.24161 0C4.62921 0 4.96332 0.139305 5.24394 0.417916L7.46117 2.6468C7.74272 2.92541 7.8835 3.25046 7.8835 3.62194C7.8835 3.99342 7.74272 4.31846 7.46117 4.59708C7.17962 4.87569 6.8455 5.01499 6.45884 5.01499C6.07217 5.01499 5.73759 4.87569 5.4551 4.59708L3.23787 2.40302C2.95631 2.12441 2.81554 1.79379 2.81554 1.41116C2.81554 1.02854 2.95631 0.697455 3.23787 0.417916ZM4.64564 17.1346C4.92719 17.4132 5.06797 17.7442 5.06797 18.1278C5.06797 18.5114 4.92719 18.842 4.64564 19.1197L2.4284 21.3137C2.14685 21.5923 1.81274 21.7316 1.42607 21.7316C1.03941 21.7316 0.704827 21.5923 0.422335 21.3137C0.139843 21.0351 -0.00093385 20.7045 4.66148e-06 20.3219C0.000943173 19.9392 0.14172 19.6082 0.422335 19.3286L2.67476 17.1346C2.95631 16.8559 3.28479 16.7166 3.6602 16.7166C4.0356 16.7166 4.36408 16.8559 4.64564 17.1346ZM10.0655 19.6769L14.5 17.0301L18.9345 19.7117L17.7731 14.6967L21.6796 11.3534L16.5413 10.9006L14.5 6.16426L12.4587 10.8658L7.32039 11.3186L11.2269 14.6967L10.0655 19.6769ZM14.5 20.3037L8.65777 23.7864C8.39968 23.9489 8.12986 24.0186 7.8483 23.9953C7.56675 23.9721 7.32039 23.8793 7.10923 23.7167C6.89806 23.5542 6.73382 23.3513 6.61651 23.108C6.49919 22.8646 6.47573 22.5916 6.54612 22.2889L8.09466 15.7067L2.92112 11.2837C2.68649 11.0748 2.54009 10.8366 2.4819 10.5691C2.42371 10.3016 2.44107 10.0407 2.53398 9.7862C2.6269 9.53173 2.76767 9.32278 2.95632 9.15932C3.14496 8.99587 3.40305 8.89139 3.73059 8.84589L10.5583 8.25384L13.1978 2.05475C13.3151 1.77614 13.4972 1.56718 13.744 1.42788C13.9909 1.28857 14.2429 1.21892 14.5 1.21892C14.7572 1.21892 15.0091 1.28857 15.256 1.42788C15.5028 1.56718 15.6849 1.77614 15.8022 2.05475L18.4417 8.25384L25.2694 8.84589C25.5979 8.89232 25.856 8.9968 26.0437 9.15932C26.2314 9.32185 26.3722 9.53081 26.466 9.7862C26.5599 10.0416 26.5777 10.303 26.5195 10.5705C26.4613 10.838 26.3145 11.0757 26.0789 11.2837L20.9053 15.7067L22.4539 22.2889C22.5243 22.5907 22.5008 22.8637 22.3835 23.108C22.2662 23.3522 22.1019 23.5551 21.8908 23.7167C21.6796 23.8783 21.4333 23.9712 21.1517 23.9953C20.8701 24.0195 20.6003 23.9498 20.3422 23.7864L14.5 20.3037Z" fill="#0E426C"/>
         </svg>
     );
+    const Home = () => (
+      <svg width="25" height="25" viewBox="0 0 237 237" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M11.8816 130.196H23.7149V213.029C23.7149 226.046 34.3649 236.696 47.3816 236.696H189.382C202.398 236.696 213.048 226.046 213.048 213.029V130.196H224.882C229.615 130.196 233.993 127.356 235.768 122.859C237.543 118.481 236.597 113.392 233.165 109.961L126.783 3.46059C125.689 2.3636 124.388 1.49328 122.957 0.899468C121.525 0.305655 119.991 0 118.441 0C116.891 0 115.356 0.305655 113.925 0.899468C112.493 1.49328 111.193 2.3636 110.098 3.46059L3.47993 109.961C0.0482592 113.392 -0.898408 118.481 0.876592 122.859C2.65159 127.237 7.02993 130.196 11.7633 130.196H11.8816ZM118.382 28.5473L189.382 99.5473V213.029H47.3816V99.5473L118.382 28.5473Z" fill="#0E426C"/>
+        <path d="M78.0299 149.72L78.7399 150.43L118.382 189.361L158.023 150.43C168.082 140.726 168.318 124.87 158.733 114.811L158.023 114.101C147.728 103.925 131.28 103.925 121.103 114.101L118.5 116.705L115.897 114.101C105.602 103.925 89.1533 103.925 78.9766 114.101C68.9183 123.805 68.6816 139.661 78.2666 149.72H78.0299Z" fill="#0E426C"/>
+      </svg>
+    );
+    
 
 
 
@@ -333,24 +334,24 @@ class OfficeHours extends Component<OfficeHoursProps> {
             </div>
           </div>
 
-          {/* Work & Colleague */}
+          {/* Boss & Colleague */}
           <div className="colleagues">
             <div className="cate-container">
               <div className="cate-icon-title">
                 <CoWorker />
               <label className="category-title">
-                {t("ohColleague", { ns: "officehour" })}
+                {t("ohBossCoworker", { ns: "officehour" })}
               </label>
               </div>
               <div className="section-view-more">
-                <Link to="/recording?filter=colleague" onClick={() => window.scrollTo(0, 0)}>
+                <Link to="/recording?filter=bossCoworker" onClick={() => window.scrollTo(0, 0)}>
                   {viewMoreText}
                 </Link>
               </div>
             </div>
 
             <div className="main-mid">
-              {workAndColleagues.map((recording, index) => {
+              {bossAndCoworkers.map((recording, index) => {
                 return (
                   <div className="oh-each-recording" key={index}>
                     <div className="rec-content">
@@ -399,39 +400,6 @@ class OfficeHours extends Component<OfficeHoursProps> {
             </div>
           </div>
         
-          {/* Work & Boss */}
-          <div className="boss">
-            <div className="cate-container">
-              <div className="cate-icon-title">
-                <Boss />
-                <label className="category-title">
-                  {t("ohBoss", { ns: "officehour" })}
-                </label>
-              </div>
-              <div className="section-view-more">
-                <Link to="/recording?filter=boss" onClick={() => window.scrollTo(0, 0)}>
-                  {viewMoreText}
-                </Link>
-              </div>
-            </div>
-
-            <div className="main-boss">
-              {workAndBoss.map((recording, index) => {
-                return (
-                  <div className="oh-each-recording" key={index}>
-                    <div className="rec-content">
-                      <div className="rec-date">{recording.date}</div>
-                      <div className="rec-title">{recording.title}</div>
-                    </div>
-                    <span>
-                      < this.PlayIconRound recordingId={recording.id} />
-                    </span>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-
           {/* Personal Development */}
           <div className="self-dev">
             <div className="cate-container">
@@ -483,6 +451,39 @@ class OfficeHours extends Component<OfficeHoursProps> {
 
             <div className="main-focusGrp">
               {focusGrp.map((recording, index) => {
+                return (
+                  <div className="oh-each-recording" key={index}>
+                    <div className="rec-content">
+                      <div className="rec-date">{recording.date}</div>
+                      <div className="rec-title">{recording.title}</div>
+                    </div>
+                    <span>
+                      < this.PlayIconRound recordingId={recording.id} />
+                    </span>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Family */}
+          <div className="family">
+            <div className="cate-container">
+              <div className="cate-icon-title">
+                <Home />
+                <label className="category-title">
+                  {t("ohFamily", { ns: "officehour" })}
+                </label>
+              </div>
+              <div className="section-view-more">
+                <Link to="/recording?filter=family" onClick={() => window.scrollTo(0, 0)}>
+                  {viewMoreText}
+                </Link>
+              </div>
+            </div>
+
+            <div className="main-focusGrp">
+              {family.map((recording, index) => {
                 return (
                   <div className="oh-each-recording" key={index}>
                     <div className="rec-content">

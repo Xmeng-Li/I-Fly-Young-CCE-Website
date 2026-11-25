@@ -229,7 +229,7 @@
 .most-recent, 
 .colleagues, 
 .faith,
-.boss, 
+.family, 
 .self-dev, 
 .focus  {
   display: flex;
@@ -322,15 +322,16 @@
   border-radius: 8px;
   background: var(--Purple-300, #F7F3FF);
 }
-.boss {
+.self-dev {
   border-radius: 8px;
   background: #fef5e9;
+  
 }
-.self-dev {
+.focus {
   border-radius: 8px;
   background:  #F2FCEB;
 }
-.focus {
+.family {
   border-radius: 8px;
   background:  #FEFAE4;
 }
@@ -506,7 +507,7 @@
   .most-recent,
   .colleagues,
   .faith,
-  .boss,
+  .family,
   .self-dev,
   .focus {
     max-width: 550px;
@@ -635,7 +636,7 @@
   .most-recent,
   .colleagues,
   .faith,
-  .boss,
+  .family,
   .self-dev,
   .focus {
     max-width: 550px;
@@ -804,7 +805,7 @@
   .most-recent,
   .colleagues,
   .faith,
-  .boss,
+  .family,
   .self-dev,
   .focus {
     max-width: 335px;
@@ -1036,7 +1037,7 @@
   .most-recent,
   .colleagues,
   .faith,
-  .boss,
+  .family,
   .self-dev,
   .focus {
     width: 420px;
@@ -1258,7 +1259,7 @@
   .most-recent,
   .colleagues,
   .faith,
-  .boss,
+  .family,
   .self-dev,
   .focus {
     width: 375px;
@@ -1491,7 +1492,7 @@
   .most-recent,
   .colleagues,
   .faith,
-  .boss,
+  .family,
   .self-dev,
   .focus {
     width: 375px;
@@ -1724,7 +1725,7 @@
   .most-recent,
   .colleagues,
   .faith,
-  .boss,
+  .family,
   .self-dev,
   .focus {
     width: 325px;
@@ -1984,7 +1985,7 @@
   .most-recent,
   .colleagues,
   .faith,
-  .boss,
+  .family,
   .self-dev,
   .focus {
     width: 270px;

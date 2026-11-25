@@ -5,11 +5,11 @@
 
   "viewAll": "查看所有",
   "ohRecent": "最近",
-  "ohColleague": "工作與同事",
+  "ohBossCoworker": "老闆與同事",
   "ohFaith": "信仰與工作",
-  "ohBoss": "工作與上司",
   "ohDev": "個人發展",
   "ohFocus": "焦點小組",
+  "ohFamily": "家庭",
 
   
   "MeetingTitle": "問答時間 & 形式",
@@ -104,11 +104,11 @@
   "topic": "主題",
   "categories": {
     "allTopic": "所有主題",
-    "boss": "工作與上司",
-    "colleague": "工作與同事",
+    "bossCoworker": "老闆與同事",
     "faith": "信仰與工作",
     "development": "個人發展",
-    "focusGroup": "焦點小組"
+    "focusGroup": "焦點小組",
+    "family": "家庭"
   },
   "viewMore": "查看更多",
   "search": "搜尋",
@@ -117,6 +117,14 @@
 
 
   "recordings": [
+    {
+      "id" : "199",
+      "date": "11/23/2026",
+      "title": "家庭篇 -- 用對的心陪孩子長大",
+      "question": "Q1.如何教導孩子做正確的事 參考1: 我佩服你承擔責任的勇氣 ",
+      "category": "Family",
+      "audioUrl": "/audio/CCE20261123_家庭篇-用心愛孩子.mp3"
+    },
     {
       "id" : "198",
       "date": "11/16/2026",
@@ -138,7 +146,7 @@
       "date": "10/26/2026",
       "title": "我老闆的言行對我造成很大的困擾, 我該怎麽辦?",
       "question": "Q1.我的老闆很情緒化,會用粗俗的話語責駡我們, 我盡可能站在他的角度來理解他, 但還是常有離職的念頭。我該怎麽辦？Q2.我的異性老闆對我過於熱情, 從其他女同事口中得知, 他經常對女員工進行言語和肢體的騷擾。我該怎麽辦？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20261026_老闆言行的困擾.mp3"
     },
     {
@@ -162,7 +170,7 @@
       "date": "10/05/2026",
       "title": "如何有效的幫助身邊有需要的人？",
       "question": "Q1.哪些是幫助者應當把握的原則或避免的陷阱？Q2.如何幫助染上毒癮的人？Q3.如何幫助有心理疾病(如妄想症)的人？Q4.如何幫助婚姻有困難甚至離異的家庭？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20261005_幫助有需要的人.mp3"
     },
     {
@@ -178,7 +186,7 @@
       "date": "09/21/2026",
       "title": "與難相處的同事共事",
       "question": "Q1.你遇過哪些類型的難相處的同事？Q2.我們如何相處，成為他們的祝福？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260921_難相處的同事.mp3"
     },
     {
@@ -186,7 +194,7 @@
       "date": "09/14/2026",
       "title": "享受工作: 設立並維護職場上的健康界限",
       "question": "Q1.哪些是在職場上需要設立的健康界限？Q2.如何設立並維護這些界限？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260914_職場上的健康界限.mp3"
     },
     {
@@ -210,7 +218,7 @@
       "date": "08/24/2026",
       "title": "我的工作讓我很難受, 我該怎麽辦?",
       "question": "Q1.我的老闆不理解我的努力，還對我表達負面情緒, 讓我很想辭職, 我該怎麽辦？Q2.我的同事常常對我有言語暴力, 處處刁難, 我想反擊卻又説不過他, 這樣的處境讓我很痛苦, 我該怎麽辦？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260824_想辭職MP3.mp3"
     },
     {
@@ -234,7 +242,7 @@
       "date": "08/03/2026",
       "title": "(活出愛來)管理績效不好的下屬",
       "question": "Q1.有位新進員工常常疏忽犯錯，我該怎麽辦？是條列所有的錯誤往上呈報？還是直接下達指令(如每周最多只能犯五次錯誤)？Q2.有位老員工因工作速度慢而經常加班, 我嘗試過不同的方法想幫他, 但成效不彰. 我該怎麽辦？Q3.每天的工作步調很緊凑, 我沒有足夠的時間帶領我手下幾位績效不好的下屬成長。這樣的情況我的主管知道，而且目前也沒有重大問題發生, 我還需要采取任何的措施嗎？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260803_管理績效不好的下屬.mp3"
     },
     {
@@ -266,7 +274,7 @@
       "date": "07/06/2026",
       "title": "我看見公司内部有不當的管理，造成浪費與影響士氣, 我該怎麽辦?",
       "question": "Q1.其他部門的管理階層沒有采取有效的措施，導致公司資源的浪費, 我該怎麽辦? Q2.其他部門的管理階層在人員晉升的上的處理不能服衆, 造成有人不滿, 我也擔心類似不公的情況發生在我身上。我該怎麽辦？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260706_不當的管理MP3.mp3"
     },
     {
@@ -298,7 +306,7 @@
       "date": "06/08/2026",
       "title": "當權威人士意見不一致時，我該怎麼辦？",
       "question": "Q1.當權威人士意見不一致時，我該如何權衡他們的意見並決定採取哪個方向？Q2.當我無法滿足每個人的期望時，如何在不損害人際關係的情況下拒絕？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260608_权威意见不一致.mp3"
     },
     {
@@ -306,7 +314,7 @@
       "date": "06/01/2026",
       "title": "我看到職場上的不公平，該怎麼辦？",
       "question": "Q1.我如何判斷，自己看到的是全貌，還是只是部分事實？Q2.“幫助同事”，和“捲入事件”，有什麼區別？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260601_职场上的不公平.mp3"
     },
     {
@@ -346,7 +354,7 @@
       "date": "04/27/2026",
       "title": "我的上司積極發展副業，讓我很困擾，我該怎麽辦? ",
       "question": "Q1. 我的上司邀請與帶動團隊成員參與她的副業, 並在工作時間頻繁地傳遞副業相關訊息，違反公司明文規定(禁止在上班時間進行副業經營或相關的活動)。我該如何回應? Q2. 與她在副業上較為配合的同事，在正職工作上似乎會獲得更多關注或資源。我擔心，如果我不參與或選擇保持距離，可能會影響到我在正職工作的表現機會。我該怎麽辦?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260427_上司發展副業.mp3"
     },
     {
@@ -354,7 +362,7 @@
       "date": "04/20/2026",
       "title": "跨團隊合作的關鍵挑戰與應對",
       "question": "Q1.在跨團隊或跨職能合作中，有哪些常見的挑戰和機會？Q2.如何兼顧工作果效與良好合作關係？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260420跨团队合作.mp3"
     },
     {
@@ -402,7 +410,7 @@
       "date": "03/09/2026",
       "title": "我在工作上遇到不公平的對待，讓我覺得很不舒服，想要爭取，但又有顧慮，我該怎麼辦？",
       "question": "Q1. 什麼是公平？公平可能嗎？除了公平之外，還有什麼因素我們可以考量？Q2. 怎麼爭取？我的顧慮是什麼？我該考慮什麽？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260309_遇到不公平的對待.mp3"
     },
     {
@@ -410,7 +418,7 @@
       "date": "03/02/2026",
       "title": "職場帶領團隊",
       "question": "Q1. 帶領團隊最重要的核心能力是什麼？Q2. 在職場帶領團隊時,最常遇到的挑戰有哪些？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20260302_職場帶領團隊.mp3"
     },
     {
@@ -474,7 +482,7 @@
       "date": "12/22/2025",
       "title": "1. 關於 CCE 贊助學徒計劃 2. 作爲用人主管，如何藉著綫上面談找到合適的跨國遠距員工?",
       "question": "Q1. CCE 贊助學徒計劃是什麽? 爲什麽？Q2.CCE 贊助學徒計劃提供什麽服務? 服務的對象是誰？Q3. CCE 贊助學徒計劃與數字/數位服務 有什麽不同？Q4.我該在綫上面談時問哪些問題？觀察什麽？Q5. 跨國遠距員工有什麽特別的考量？<案例>我的團隊要在東南亞要增聘一位成員, 專門處理許多行政事項(包含大量的文件與電郵)，感覺綫上面談很難知道他/她是否可以應付工作上的事情；所以面談時有那些觀察/問題比較關鍵？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20251222_1贊助學徒2面談跨國員工MP3.m4a"
     },
     {
@@ -490,7 +498,7 @@
       "date": "12/08/2025",
       "title": "成爲一個勝任且快樂的主管/領導",
       "question": "Q1.身為(中階)主管，如何有效傳達上級指令，以及應對第一線員工的抵觸情緒和負面反應？Q2.如何為你的團隊爭取權益，例如，讓功勞歸於應得之人，避免其他團隊領導將責任推卸給我的團隊？Q3. 為員工設定合理的期望",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20251208_快樂的主管MP3.mp3"
     },
     {
@@ -530,7 +538,7 @@
       "date": "10/27/2025",
       "title": "有效的與老闆溝通",
       "question": "Q1. 因為工作的結構比較有彈性(工作時間自由)，所以跟老闆的溝通主要以傳訊息為主，溝通的方式很被動，只能等待老闆回覆才能進行下一步。 平時也沒有固定的一對一溝通/開會。 請問有什麼建議，可以改善溝通的模式與效率？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20251027_有效的與老闆溝通MP3.mp3"
     },
     {
@@ -538,7 +546,7 @@
       "date": "10/20/2025",
       "title": "與(未信主或價值觀不同的)同事打交道",
       "question": "Q1. 如何與外邦人同事打交道，感覺與外邦人同事沒有太多共同語言? Q2. 職場中如何與價值觀不同的同事打交道?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20251020_與未信主同事打交道MP3.mp3"
     },
     {
@@ -570,7 +578,7 @@
       "date": "09/22/2025",
       "title": "如何與這樣的領導者共事",
       "question": "Q1. 我最無法忍受那些領導者的軟弱或是能力上的不足? Q2. 領導對外協調能力弱，經常催逼我們團隊幫其他團隊做“嫁衣”，導致我們自己的專案一再被拖延，甚至需要加班趕進度。我該如何與這樣的領導者共事？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250922_與領導共事MP3.mp3"
     },
     {
@@ -594,7 +602,7 @@
       "date": "08/25/2025",
       "title": "工作與生活判若兩人",
       "question": "Q1. 一進入到工作，我就像戰鬥機進入戰場一樣警覺強勢，防禦周圍的同事。但在生活中，自己就會很放鬆、很弱勢。完全像兩個人一樣，爲什麽? 怎麼協調平衡呢？ Q2. 我的工作與生活態度習慣是一樣的嗎？我是將生活的態度與習慣，帶入工作，還是將工作的態度與習慣，帶入生活? ",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250825_工作與生活判若兩人MP3.mp3"
     },
     {
@@ -618,7 +626,7 @@
       "date": "08/04/2025",
       "title": "在可利用資源有限的情況下（對考核、績效、獎金、獎勵沒有太多話語權），如何調動員工積極性？",
       "question": "Q1. 職場上的驅動力有哪些？Q2. 如何讓員工在工作中找到主人翁的感覺，成長與職能掛鉤，有使命感？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250804_调动员工积极性.mp3"
     },
     {
@@ -642,7 +650,7 @@
       "date": "07/14/2025",
       "title": "如何處理與同事的利益衝突",
       "question": "Q1. 如果在職場上我不爭取利益，同事搶走我的資源怎麼辦？Q2. 進入到工作，因存在競爭關係，我會對週邊的同事很防禦很警覺，也維持表面上都很好的狀態。但在利益上我會很爭競，如果我不爭取利益，怎麼處理同事搶走屬我的資源或欺負我的問題?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250714_處理與同事的利益衝突MP3.mp3"
     },
     {
@@ -682,7 +690,7 @@
       "date": "06/09/2025",
       "title": "關於職場上的界限",
       "question": "Q1.職場上有哪些界限？這些界限是怎麽來的? Q2.我該說“不”嗎？什麽時候説？怎麽說? ",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250609_職場上的界限MP3.mp3"
     },
     {
@@ -730,7 +738,7 @@
       "date": "04/21/2025",
       "title": "我不想説閒話，但也不想得罪人，我該怎麽辦? ",
       "question": "我廠長的老婆總是跟我講論別⼈。我是神的兒女,不能跟她⼀起講別⼈的不好。但我不接她的話，她從此就不再跟我說話。我該怎麼辦？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250421_不想説閒話MP3.mp3"
     },
     {
@@ -802,7 +810,7 @@
       "date": "02/17/2025",
       "title": "看見工作上的不公義，我該怎麽辦？",
       "question": "Q1. 老闆長期壓低我的工資，讓我覺得很委屈, 我該怎麽辦？ Q2. 看見, 經歷公司裡的上,平,下級的政治鬥爭與迫害, 除了禱告, 是否應直接面對、指出、堅持、我該怎麽辦？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250217_工作上的不公義.mp3"
     },
     {
@@ -842,7 +850,7 @@
       "date": "01/13/2025",
       "title": "兩個老闆意見不同, 我該怎麽辦?",
       "question": "Q1: 我有兩個老闆(权柄), 他們的意見是衝突的, 我該聼誰的? Q2: 我該滿足哪個人的需要？我可以怎麽做?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20250113_兩個老闆MP3.mp3"
     },
     {
@@ -858,7 +866,7 @@
       "date": "12/16/2024",
       "title": "如何面對老闆...",
       "question": "Q1. 該跟老闆談漲工資嗎？我該怎麽談? Q2. 如何面對老闆交付的不可能的任務?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241216_面對老闆MP3.mp3"
     },
     {
@@ -866,7 +874,7 @@
       "date": "12/09/2024",
       "title": "尋求被理解以前, 先竭力去理解",
       "question": "如何面對上司的評價與自我評價之間的差距, 如何回應上司給的回饋?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241209_尋求被理解MP3.mp3"
     },
     {
@@ -882,7 +890,7 @@
       "date": "11/25/2024",
       "title": "如何回應領導(老闆) 的情緒",
       "question": "工作中領導的情緒不穩定，常常透過說髒話和發火的形式來處理問題（不直接說她的想法），雖然有的時候我知道她的想法，但是在這種狀態下，我也不想隨時透過這種方式來滿足她的要求，因為每次處理她的情緒也消耗我很大的力量，我該怎麼辦？我可以尋求其他的工作機會嗎?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241125_回應領導的情緒MP3.mp3"
     },
     {
@@ -890,7 +898,7 @@
       "date": "11/18/2024",
       "title": "如何帶領團隊",
       "question": "Q1: 我沒有管理人員的責任，我需要關心這個問題嗎? Q2: 作爲公司/單位的(初,中,高階)管理人員, 我該如何帶領團隊？ Q3: 作爲公司的負責人，我該如何帶領團隊？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241118_如何帶領團隊MP3.mp3"
     },
     {
@@ -914,7 +922,7 @@
       "date": "10/28/2024",
       "title": "如何處理和同事間的衝突",
       "question": "Q1: 我的同事能言善道, 喜歡搶風頭, 連我做的事也喜歡插一手邀功, 老闆拿他沒辦法, 叫我忍忍. 我該怎麽辦?  Q2: 我會因怕同事生氣而在當下妥協, 卻在事後覺得很窩囊, 我該怎麽辦?  Q3: 我會習慣選擇同事比較容易接受的方案, 來避免衝突, 這樣對嗎? 我該怎麽辦?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241028_如何處理和同事間的衝突.mp3"
     },
     {
@@ -930,7 +938,7 @@
       "date": "10/14/2024",
       "title": "作爲部門的負責人, 我該怎麽辦?",
       "question": "Q1: 我是公司人力資源部門的負責人。 有一項公司指標未能達成的原因被歸咎爲人資部門的問題. 我分析了原因，該我們人力資源部門負責的，我提出了解決方案，要解決就要改革，公司要求我出數據分析報告，我做了完整的分析報告，但是始終沒有通過審核，問題始終沒有解決，既然我解決不了這些問題，公司高層一直對我施加壓力，我該怎麽辦?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241014_部門的負責人該怎麽辦.mp3"
     },
     {
@@ -938,7 +946,7 @@
       "date": "10/07/2024",
       "title": "如何建立與老闆的關係?",
       "question": "Q1: 我最近剛從工程師調任計劃領導，對新的角色還在學習中，新老闆是行銷商務背景的，我感覺無法和她溝通，請問我該如何建立與老闆的關係? ",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20241007_建立與老闆的關係.mp3"
     },
     {
@@ -946,7 +954,7 @@
       "date": "09/30/2024",
       "title": "工作中受到委屈怎麼辦？",
       "question": "Q1. 同事的片面陳述讓老闆以為是我的錯，我該怎麼辦?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240930_職場上被冤枉MP3.mp3"
     },
     {
@@ -954,7 +962,7 @@
       "date": "09/23/2024",
       "title": "職場中與人的互動關係",
       "question": "Q1. 如何幫助有習慣性消極負面地看待他人意圖的同事? ",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240923_職場中與人的互動MP3.mp3"
     },
     {
@@ -978,7 +986,7 @@
       "date": "09/02/2024",
       "title": "順服不容易順服的老闆",
       "question": "圣经里教导要顺服老板，温和的乖僻的都要顺服。\nQ1: 攔阻順服老闆的原因有哪些？Q2: 如何克服這些攔阻？ Q3: 如果上司常常要我做他職責範圍的事情，我覺得有些不平，也覺得上司沒有承擔他該承擔的責任。該如何回應？要一味的順服嗎？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240902_順服老闆MP3.mp3"
     },
     {
@@ -986,7 +994,7 @@
       "date": "08/26/2024",
       "title": "管理不順服的下屬",
       "question": "Q1: 如何管理不聽話，不聽從安排的下屬? Q2: 我已經和我的主管報告，想將不順服的下屬調離現職，這樣的做法對不對? 我刚入职这家公司擔任组长，他是下属组员（他入职公司時間較長），我安排他事情都不弄，拖沓，最后不了了之。老是说领导安排了其它事情，要做领导的事情。",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240826_不順服的下屬MP3.mp3"
     },
     {
@@ -1058,7 +1066,7 @@
       "date": "06/24/2024",
       "title": "如何面對批評論斷的老板? 如何成爲造就下屬的主管?",
       "question": "Q1. (作爲員工) 如何面对容易批评论断他人的老板？ 我的老板较敏感，有时候会从一件事情的某个片段快速下结论，且非常自信于自己的判断，有时我会觉得比较冤枉或感受到论断，当面对论断的时候如何面对？Q2. (作爲員工) 5/27聚會的分享，当中提到对老板的信任关系，老板是否能让他人产生信任和愿意交流，需要有一些特质，但我的老板完全和这些特质相反，我对老板有不安全感和不信任感，有时的确不想多和老板说话，而老板也不会短时间内改变。当我感到不被尊重、不被倾听、被指责否定，和只有老板单方面说话的时候，该如何回应？Q3. (作爲主管) 5/27聚會提到，作为上司，常常会面对一个问题，就是不满意下属的工作，当对下属的工作不满意时，有哪些处理方式，比较能造就到對方？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240624_面對批評論斷的老板MP3.mp3"
     },
     {
@@ -1082,7 +1090,7 @@
       "date": "06/03/2024",
       "title": "搬弄是非的同事",
       "question": "Q1: 遇到喜歡搬弄是非，講閒話的同事應該怎麼辦？ 已經造成團隊之間的嫌隙。",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240603_搬弄是非的同事MP3.mp3"
     },
     {
@@ -1090,7 +1098,7 @@
       "date": "05/27/2024",
       "title": "我的員工不主動和我説話, 爲什麽?",
       "question": "Q1: 我喜歡和怎樣的人說話?  Q2: 我喜歡和怎樣的主管說話?  Q3: 我的員工不主動和我説話 , 爲什麽?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240527_員工不主動和我説話MP3.mp3"
     },
     {
@@ -1098,7 +1106,7 @@
       "date": "05/20/2024",
       "title": "如果我工作的上老闆也是我所屬教會的權柄...",
       "question": "Q1: (應該)有哪些益處? Q2: (應該)有哪些挑戰? Q3: 我工作的上老闆邀請我加入他所屬的教會,我該如何回應?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240520_老闆和教會權柄MP3.mp3"
     },
     {
@@ -1162,7 +1170,7 @@
       "date": "03/25/2024",
       "title": "加班與順服",
       "question": "Q1: 領導不停加工作 (不屬於本職工作), 要我不停加班, 我需要一直順服嗎？ Q2: 該如何有智慧與老闆溝通?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240325加班與順服.mp3"
     },
     {
@@ -1170,7 +1178,7 @@
       "date": "03/18/2024",
       "title": "如何面對公司内的小團體？",
       "question": "Q1: 公司内爲什麽會有小團體? Q2: 我該參與公司的小團體嗎? ",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240318公司内的小團體.mp3"
     },
     {
@@ -1178,7 +1186,7 @@
       "date": "03/11/2024",
       "title": "管理: 帶領專業知識豐富或者「獨行俠」類型的同事",
       "question": "Q1. 如何帶領、或者幫助專業知識與我不相上下、甚至超越我的個人或團隊？Q2. 如何帶領、幫助很有主見、或者「獨行俠」類型的個人？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240311_管理MP3.mp3"
     },
     {
@@ -1186,7 +1194,7 @@
       "date": "03/04/2024",
       "title": "如何回應對我懷有敵意的同事",
       "question": "Q1. 明顯感覺組裡某位同事對我懷有敵意，我與他溝通常碰釘子。可能的原因是什麼？ Q2. 我該如何調整自己、或採取什麼行動，以便讓工作順利進行？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240304_懷有敵意的同事MP3.mp3"
     },
     {
@@ -1194,7 +1202,7 @@
       "date": "02/26/2024",
       "title": "上司交辦我不熟悉領域的項目",
       "question": "Q1. 上司交給我一項任務，任務的項目不是我所熟悉的領域，讓我覺得困難重重, 壓力很大。我的上司到底在想什麼？ Q2. 我是否要接受這個任務，我該考慮什麼？我該如何回應？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240226_上司交辦我不熟悉領域的項目.mp3"
     },
     {
@@ -1202,7 +1210,7 @@
       "date": "02/19/2024",
       "title": "與(過度自信 或 喜歡長篇大論的)人共事",
       "question": "Q1: 如何回應過度自信的人, 或與這樣的人共事? Q2: 如何與喜歡長篇大論(分享過多資訊或喋喋不休)的人有效溝通?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240219_與過度自信喜歡長篇大論的人共事.mp3"
     },
     {
@@ -1210,7 +1218,7 @@
       "date": "02/05/2024",
       "title": "所有老闆在乎(關心)的, 我都需要在乎(關心)嗎?",
       "question": "Q1. 如果同事和老板之間存在某些張力，我適合和這位同事走得太近吗?  Q2. 所有老闆在乎(關心)的事中, 我都需要在乎(關心)嗎? 哪些我需要在乎(關心)? ",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240205_關心老闆在乎的哪些事.mp3"
     },
     {
@@ -1218,7 +1226,7 @@
       "date": "01/29/2024",
       "title": "如何與老闆相處 ",
       "question": "Q1 老闆可以當成朋友嗎?  Q2 與老闆相處有什麽界限? ",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240129_與老闆相處.mp3"
     },
     {
@@ -1234,7 +1242,7 @@
       "date": "01/15/2024",
       "title": "管理員工對任務分配的期望",
       "question": "Q1: 我組裏的一位員工在工作上會挑事做. 他喜歡挑利于自己绩效、成长或其他有利方面的工作来做，安排给他看来不好的工作时，有一定的情绪或会表达不满，该如何处理？Q2: 在主管交辦各式不同的差事中,我喜歡那些對我績效或成長有幫助的. 我能表達我的喜好嗎? 該如何表達?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240115_對工作内容的期待MP3.mp3"
     },
     {
@@ -1242,7 +1250,7 @@
       "date": "01/08/2024",
       "title": "如何處理同事的期望",
       "question": "Q1: 我的同事會和我分享他(她)對公司老闆和其他同事的負面看法，但我不同意，我可以做什麽? Q2: 介紹我進公司的同事(也是主内家人) 期待我在公司的業務上凡事要先知會她。她並不是我的主管，我該怎麽辦?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20240108_職場服事MP3.mp3"
     },
     {
@@ -1322,7 +1330,7 @@
       "date": "10/16/2023",
       "title": "工作場所中的關係和衝突",
       "question": "Q1: 面對職場人際關係的挑戰，我該怎麼辦? Q2: 職場價值觀和同事領導不同，沒辦法融入任一個隊伍，我該怎麼辦?",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20231016_人際關係與價值觀MP3.mp3"
     },
     {
@@ -1354,7 +1362,7 @@
       "date": "09/18/2023",
       "title": "我的主管不願幫忙; 好的管理者",
       "question": "Q1： 我有困難、主管不願幫我解決時、怎麼辦？ Q2： 一個好的管理者需要具備哪些素質，如何在工作中培養這些素質？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230918_管理者的素質MP3.mp3"
     },
     {
@@ -1362,7 +1370,7 @@
       "date": "09/11/2023",
       "title": "與強勢的人溝通",
       "question": "Q1. 一個較為強勢的人會有哪些表現？ Q2. 我該如何與強勢的同事或上司溝通？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230911_與強勢的人溝通MP3.mp3"
     },
     {
@@ -1394,7 +1402,7 @@
       "date": "08/07/2023",
       "title": "不公平的老闆和適當的溝通",
       "question": "Q1: 如果覺得上司不公義, 要如何順服 ? Q2: 溝通: 工作成效和表現，没有让上级满意，該如何面对和应答？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230807_品格_溝通MP3.mp3"
     },
     {
@@ -1410,7 +1418,7 @@
       "date": "07/24/2023",
       "title": "同事、老闆和界限",
       "question": "Q1：我應該在與工作無關的私人事務上幫助同事嗎？界限是什麼？Q2: 我應該在與工作無關的私人事務上幫助老闆嗎？界限是什麼？Q3：我已經在私人事務（與工作無關）上幫助老闆一段時間了，但我不想再這樣做了。 我該怎麼辦？",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230724私人事務_同事_老闆和界限MP3.mp3"
     },
     {
@@ -1442,7 +1450,7 @@
       "date": "06/12/2023",
       "title": "提問",
       "question": "Q1. 你的老闆會問很難的問題嗎？ 那些問題是什麼？ 如何給出最好的回答？ Q2.在工作中要問（我的老闆/同事/我自己？）哪些重要問題？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230612_提問mp3.mp3"
     },
     {
@@ -1490,7 +1498,7 @@
       "date": "04/17/2023",
       "title": "如何祝福不可愛(不容易愛)的老板?",
       "question": "Q1.如何祝福不可愛(不容易愛)的老闆? 上次分享到苦毒是攔阻祝福老闆的因素，時間的洪流在神的手中。請問如果一個基督徒老闆流露出自身的驕傲，情緒波動大，常帶著怒氣，個性很強勢，容易批評論斷別人，在相處過程中常常感受到不被尊重和被論斷與誤解的時候，如何不產生苦毒更好的祝福老闆？請問在這一塊上能否有更詳細的分享如何勝過自己的苦毒和這些消極的感受而去繼續愛一個不可愛的人？ Q2.如何做一個可(容易)愛的老闆？ Q3.正常經營的欠款是否要追回？怎麼追回才是符合神心意？追債的心很迫切，是不是不榮耀神了？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230417_祝福不容易愛的老板_應收賬款.mp3"
     },
     {
@@ -1498,7 +1506,7 @@
       "date": "04/10/2023",
       "title": "祝福你的僱主 VS. 追隨你的僱主",
       "question": "Q1. 請解釋一下3/27提到的“想在老板前面，做在老板后面”，能否举一个实际案例？ Q2.同上, 如果在某一项业务中，发现了存在的问题，可否向老板提出？ 或者提出方向性建议？ Q3.职场中，销售价格与利润比例怎么设定是在 神的心意中？ Q4.職場上“祝福老闆” 和 “順服老闆” 有什麽不同嗎？這樣的觀點適用於教會的權柄嗎?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230410_銷售價格_祝福老闆和順服老闆的不同.mp3"
     },
     {
@@ -1506,7 +1514,7 @@
       "date": "04/03/2023",
       "title": "我的僱主不重視我、不聽我説話，我該怎麼辦？",
       "question": "我的老闆不重視我的意見 1.他做決定都不徵詢我的意見, 我該怎麽辦? 2.他會徵詢我的意見, 但仍然堅持自己的做法, 我該怎麽辦?",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230403_我的老闆不重視我的意見.mp3"
     },
     {
@@ -1514,7 +1522,7 @@
       "date": "03/27/2023",
       "title": "我想要什麼，我需要什麼，以及我如何從我的老闆那裡得到我所需要的？",
       "question": "",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230327_從我的老闆得到什麽.mp3"
     },
     {
@@ -1530,7 +1538,7 @@
       "date": "03/13/2023",
       "title": "與基督徒同事相處",
       "question": "Q1. 同事全部是基督徒，大家来自不同的教会，也有来自相同的教会，如何面对工作中其他基督徒同事的罪性和彼此间的冲突和张力？（例如骄傲，争竞，懒惰，小团体，捧高踩低，所说的和所行的不一致，对真理的解读不一致等）。",
-      "category": "Colleague",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20230313_同事是基督徒_r1.mp3"
     },
     {
@@ -1586,7 +1594,7 @@
       "date": "12/05/2022",
       "title": "老闆對我的工作不滿意",
       "question": "",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20221205_老闆對我的工作不滿意.mp3"
     },
     {
@@ -1610,7 +1618,7 @@
       "date": "10/17/2022",
       "title": "如何和老闆(重新)建立信任",
       "question": "Q1.如何建立和老闆之間的信任？ Q2.如何重建和老闆之間的信任？",
-      "category": "Boss",
+      "category": "BossAndCoworkers",
       "audioUrl": "/audio/CCE20221017_建立和老闆之間的信任.mp3"
     },
     {

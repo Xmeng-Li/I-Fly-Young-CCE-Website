@@ -114,11 +114,11 @@ class recording extends Component<RecordingProp, RecordingState> {
   
     const topicMap: Record<string, string | null> = {
       allTopic: null,
-      boss: "Boss",
-      colleague: "Colleague",
+      bossCoworker: "BossAndCoworkers",
       faith: "Faith",
       development: "Development",
       focusGroup: "Focus",
+      family: "Family",
     };
     // Apply topic filter
     const topicFiltered = topicMap[selectedTopic] == null
