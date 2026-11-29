@@ -101,7 +101,7 @@ const Home = () => {
           
           {/* Winter time change or no OH*/}
           <div className="home-recording-item">
-            <div className="home-recording-title">{t("homeTimeChange")}</div>
+            <div className="home-recording-title">{t("homeNoOH")}</div>
           </div>
           {mostRecentRecordings.map((rec) => (
             <div key={rec.id} className="home-recording-item">
